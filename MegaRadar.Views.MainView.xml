@@ -1,0 +1,572 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<!--<view width="327" height="225">
+  <control progid="DecalControls.FixedLayout" name="Wrapper">
+    <control progid="DecalControls.Notebook" name="Tabs" >
+      <page label="Players">
+        <control progid="DecalControls.FixedLayout" name="TestLayout">
+          <control progid="DecalControls.List" name="TestList0"  >
+            <column progid="DecalControls.TextColumn" name="Test0Name"  fixedwidth="60"/>
+            <column progid="DecalControls.TextColumn" name="Test0XY" fixedwidth="80"/>
+            <column progid="DecalControls.TextColumn" name="Test0Dist" fixedwidth="40"/>
+            <column progid="DecalControls.IconColumn" name="Test0Call" fixedwidth="16"/>
+            <column progid="DecalControls.IconColumn" name="Test0Yield" fixedwidth="16"/>
+            <column progid="DecalControls.IconColumn" name="Test0Lock" fixedwidth="16"/>
+            <column progid="DecalControls.IconColumn" name="Test0Imp" fixedwidth="10" />
+            <column progid="DecalControls.IconColumn" name="Test0Acid" fixedwidth="10" />
+            <column progid="DecalControls.IconColumn" name="Test0Blade" fixedwidth="10" />
+            <column progid="DecalControls.IconColumn" name="Test0Bludg" fixedwidth="10" />
+            <column progid="DecalControls.IconColumn" name="Test0Cold" fixedwidth="10" />
+            <column progid="DecalControls.IconColumn" name="Test0Fire" fixedwidth="10" />
+            <column progid="DecalControls.IconColumn" name="Test0Light" fixedwidth="10" />
+            <column progid="DecalControls.IconColumn" name="Test0Pierce" fixedwidth="10" />
+            <column progid="DecalControls.IconColumn" name="Test0Vuln" fixedwidth="10" />
+            <column progid="DecalControls.IconColumn" name="Test0Coord" fixedwidth="10" />
+            <column progid="DecalControls.IconColumn" name="Test0Quick" fixedwidth="10" />
+            <column progid="DecalControls.IconColumn" name="Test0Del" fixedwidth="16" />
+            <column progid="DecalControls.TextColumn" name="Test0ID" />
+          </control>
+          <control progid="DecalControls.List" name="TestList1"  >
+            <column progid="DecalControls.TextColumn" name="Test1Name"  fixedwidth="60"/>
+            <column progid="DecalControls.TextColumn" name="Test1XY" fixedwidth="80"/>
+            <column progid="DecalControls.TextColumn" name="Test1Dist" fixedwidth="40"/>
+            <column progid="DecalControls.IconColumn" name="Test1Heal"  fixedwidth="16" />
+            <column progid="DecalControls.IconColumn" name="Test1Stam"  fixedwidth="16" />
+            <column progid="DecalControls.TextColumn" name="Test1Filler"  fixedwidth="78" />
+            <column progid="DecalControls.IconColumn" name="Test1Del" fixedwidth="16" />
+            <column progid="DecalControls.TextColumn" name="Test1ID" />
+          </control>
+          <control progid="DecalControls.StaticText"  name="EnemiesLabel"      left="5"   width="80"  height="30" text="Enemies # : "/>
+          <control progid="DecalControls.StaticText"  name="EnemiesNum"        left="85"   width="30"  height="30" text=""/>
+          <control progid="DecalControls.StaticText"  name="FriendsLabel"      left="115"   width="80"  height="30" text="Friends # : "/>
+          <control progid="DecalControls.StaticText"  name="FriendsNum"        left="195"   width="30"  height="30" text=""/>
+        </control>
+      </page>
+
+      <page label="Def">
+        <control progid="DecalControls.FixedLayout" name="DefinedLayout">
+          <control progid="DecalControls.List" name="DefinedList" >
+            <column progid="DecalControls.IconColumn" name="DefinedItemIcon"  fixedwidth="16" />
+            <column progid="DecalControls.TextColumn" name="DefinedItemName"  fixedwidth="125"/>
+            <column progid="DecalControls.TextColumn" name="DefinedItemXY" fixedwidth="80"/>
+            <column progid="DecalControls.TextColumn" name="DefinedItemDist" fixedwidth="30"/>
+            <column progid="DecalControls.IconColumn" name="DefinedItemDel" fixedwidth="16" />
+            <column progid="DecalControls.TextColumn" name="DefinedItemID" />
+          </control>
+        </control>
+      </page>
+
+      <page label="Mobs">
+        <control progid="DecalControls.FixedLayout" name="MonsterLayout">
+          <control progid="DecalControls.List" name="MonsterList" >
+            <column progid="DecalControls.IconColumn" name="MonsterIcon"  fixedwidth="16" />
+            <column progid="DecalControls.TextColumn" name="MonsterName"  fixedwidth="125"/>
+            <column progid="DecalControls.TextColumn" name="MonsterXY" fixedwidth="80"/>
+            <column progid="DecalControls.TextColumn" name="MonsterDist" fixedwidth="30"/>
+            <column progid="DecalControls.IconColumn" name="MonsterDel" fixedwidth="16" />
+            <column progid="DecalControls.TextColumn" name="MonsterID" />
+          </control>
+        </control>
+      </page>
+
+      <page label="Corpse">
+        <control progid="DecalControls.FixedLayout" name="CorpseLayout">
+          <control progid="DecalControls.List" name="CorpseList" >
+            <column progid="DecalControls.IconColumn" name="CorpseIcon"  fixedwidth="16" />
+            <column progid="DecalControls.TextColumn" name="CorpseName"  fixedwidth="125"/>
+            <column progid="DecalControls.TextColumn" name="CorpseXY" fixedwidth="80"/>
+            <column progid="DecalControls.TextColumn" name="CorpseDist" fixedwidth="30"/>
+            <column progid="DecalControls.IconColumn" name="CorpseDel" fixedwidth="16" />
+            <column progid="DecalControls.TextColumn" name="CorpseID" />
+          </control>
+        </control>
+      </page>
+
+      <page label="Port">
+        <control progid="DecalControls.FixedLayout" name="PortalLayout">
+          <control progid="DecalControls.List" name="PortalList" >
+            <column progid="DecalControls.IconColumn" name="CorpseIcon"  fixedwidth="16" />
+            <column progid="DecalControls.TextColumn" name="CorpseName"  fixedwidth="125"/>
+            <column progid="DecalControls.TextColumn" name="CorpseXY" fixedwidth="80"/>
+            <column progid="DecalControls.TextColumn" name="CorpseDist" fixedwidth="30"/>
+            <column progid="DecalControls.IconColumn" name="CorpseDel" fixedwidth="16" />
+            <column progid="DecalControls.TextColumn" name="CorpseID" />
+          </control>
+        </control>
+      </page>
+
+      <page label="NPCs">
+        <control progid="DecalControls.FixedLayout" name="NPCLayout">
+          <control progid="DecalControls.List" name="NPCList"  >
+            <column progid="DecalControls.IconColumn" name="NPCIcon"  fixedwidth="16" />
+            <column progid="DecalControls.TextColumn" name="NPCName"  fixedwidth="125"/>
+            <column progid="DecalControls.TextColumn" name="NPCXY" fixedwidth="80"/>
+            <column progid="DecalControls.TextColumn" name="NPCDist" fixedwidth="30"/>
+            <column progid="DecalControls.IconColumn" name="NPCDel" fixedwidth="16" />
+            <column progid="DecalControls.TextColumn" name="NPCID" />
+          </control>
+        </control>
+      </page>
+
+      --><!--New PkFormat--><!--
+
+      <page label="Pks">
+        <control progid="DecalControls.FixedLayout" name="PkLayout">
+          <control progid="DecalControls.List" name="PkList"  >
+            <column progid="DecalControls.TextColumn" name="PkName"  fixedwidth="60"/>
+            <column progid="DecalControls.TextColumn" name="PkXY" fixedwidth="80"/>
+            <column progid="DecalControls.TextColumn" name="PkDist" fixedwidth="40"/>
+            <column progid="DecalControls.IconColumn" name="PkImp" fixedwidth="10" />
+            <column progid="DecalControls.IconColumn" name="PkAcid" fixedwidth="10" />
+            <column progid="DecalControls.IconColumn" name="PkBlade" fixedwidth="10" />
+            <column progid="DecalControls.IconColumn" name="PkBludg" fixedwidth="10" />
+            <column progid="DecalControls.IconColumn" name="PkCold" fixedwidth="10" />
+            <column progid="DecalControls.IconColumn" name="PkFire" fixedwidth="10" />
+            <column progid="DecalControls.IconColumn" name="PkLight" fixedwidth="10" />
+            <column progid="DecalControls.IconColumn" name="PkPierce" fixedwidth="10" />
+            <column progid="DecalControls.IconColumn" name="PkVuln" fixedwidth="10" />
+            <column progid="DecalControls.IconColumn" name="PkCoord" fixedwidth="10" />
+            <column progid="DecalControls.IconColumn" name="PkQuick" fixedwidth="10" />
+            <column progid="DecalControls.IconColumn" name="PkDel" fixedwidth="16" />
+            <column progid="DecalControls.TextColumn" name="PkID" />
+          </control>
+          <control progid="DecalControls.StaticText"  name="PkLabel"      left="5"   width="80"  height="30" text="Enemies # : "/>
+          <control progid="DecalControls.StaticText"  name="PkNum"        left="85"   width="30"  height="30" text=""/>
+        </control>
+      </page>
+
+
+      --><!--new guild layout - guild format--><!--
+
+      <page label="Guild">
+        <control progid="DecalControls.FixedLayout" name="GuildLayout">
+          <control progid="DecalControls.List" name="GuildList"  >
+            <column progid="DecalControls.TextColumn" name="GuildName"  fixedwidth="60"/>
+            <column progid="DecalControls.TextColumn" name="GuildXY" fixedwidth="80"/>
+            <column progid="DecalControls.TextColumn" name="GuildDist" fixedwidth="40"/>
+            <column progid="DecalControls.IconColumn" name="GuildHeal"  fixedwidth="16" />
+            <column progid="DecalControls.IconColumn" name="GuildStam"  fixedwidth="16" />
+            <column progid="DecalControls.TextColumn" name="GuildFiller"  fixedwidth="78" />
+            <column progid="DecalControls.IconColumn" name="GuildDel" fixedwidth="16" />
+            <column progid="DecalControls.TextColumn" name="GuildID" />
+          </control>
+          <control progid="DecalControls.StaticText"  name="GuildLabel"      left="5"   width="80"  height="30" text="Friends # : "/>
+          <control progid="DecalControls.StaticText"  name="GuildNum"        left="85"   width="30"  height="30" text=""/>
+        </control>
+      </page>
+
+      <page label="Conf">
+        <control progid="DecalControls.FixedLayout" name="SettingLayout">
+          <control progid="DecalControls.List" name="SettingList" >
+            <column progid="DecalControls.TextColumn" name="SettingItemName" fixedwidth="125" />
+            <column progid="DecalControls.TextColumn" name="SettingItemClass" fixedwidth="75" />
+            <column progid="DecalControls.TextColumn" name="SettingItemExact" fixedwidth="16" />
+            <column progid="DecalControls.IconColumn" name="SettingDelete" fixedwidth="16" />
+            <column progid="DecalControls.TextColumn" name="DefinedItemID" />
+          </control>
+
+          <control progid="DecalControls.StaticText"  name="ObjClassLbl"      left="10"   width="108"  height="25" text="Class"/>
+          <control progid="DecalControls.Choice"      name="ObjClass"         left="10"   width="238" height="25" />
+
+          <control progid="DecalControls.StaticText"  name="CustomNameTxtLbl" left="10"   width="108"  height="25" text="Name" />
+          <control progid="DecalControls.Edit"        name="CustomNameTxt"    left="10"   width="238" height="20" />
+          <control progid="DecalControls.CheckBox"    name="ExactChk"         left="265"  width="50"  height="20" text="Exact" />
+
+          <control progid="DecalControls.PushButton"  name="AddSelected"      left="10"   width="75" height="20" text="Add Selected" />
+          <control progid="DecalControls.PushButton"  name="AddCustom"        left="87"   width="75" height="20" text="Add Custom" />
+          <control progid="DecalControls.PushButton"  name="Rescan"           left="162"  width="75" height="20" text="Rescan" />
+          <control progid="DecalControls.PushButton"  name="Reload"           left="237"  width="75" height="20" text="Reload" />
+
+          <control progid="DecalControls.CheckBox"    name="Mark"             left="10"   width="100"  height="20" text="Use Markers" />
+          <control progid="DecalControls.CheckBox"    name="Beeper"           left="110"  width="100"  height="20" text="Use Alert" />
+          <control progid="DecalControls.CheckBox"    name="Pointer"          left="10"   width="100"  height="20" text="Use Pointer" />
+          <control progid="DecalControls.CheckBox"    name="PkAlert"          left="110"  width="100"  height="20" text="Use Pk Alerts" />
+          <control progid="DecalControls.CheckBox"    name="DebuffIcons"      left="210"  width="120"  height="20" text="Use Debuff Icons" />
+
+        </control>
+      </page>
+
+      <page label="Relog">
+        <control progid="DecalControls.FixedLayout" name="RelogLayout">
+          <control progid="DecalControls.CheckBox"    name="RelogEnableCb"        left="10"   width="150"   height="25" text="Relog Enable" />
+          <control progid="DecalControls.StaticText"  name="RelogRange"           left="10"   width="40"    height="25" text="Relog Range"/>
+          <control progid="DecalControls.Edit"        name="RelogRangeValue"      left="105"  width="75"    height="20" />
+          --><!--<control progid="DecalControls.StaticText"  name="RelogInterval"        left="10"   width="150"   height="25" text="Interval"/>
+            <control progid="DecalControls.Edit"        name="RelogIntervalValue"   left="10"   width="150"   height="25" />
+            <control progid="DecalControls.CheckBox"    name="RelogRemoteLogCb"     left="10"   width="150"   height="25" text="Remote Log"/>
+            <control progid="DecalControls.CheckBox"    name="RelogLowCompCb"       left="10"   width="150"   height="25" text="Log on low comps" />
+            <control progid="DecalControls.CheckBox"    name="RelogVitaeCb"         left="10"   width="150"   height="25" text="Log on 10%+ Vitae" />
+            <control progid="DecalControls.CheckBox"    name="RelogDeathCb"         left="10"   width="150"   height="25" text="Log on death" />
+            <control progid="DecalControls.CheckBox"    name="RelogDeathAnnounceCb" left="10"   width="150"   height="25" text="Announce Death in /a" />
+            <control progid="DecalControls.StaticText"  name="RelogMeleeMacro"      left="10"   width="150"   height="25" text="Melee Macro Options" />
+            <control progid="DecalControls.CheckBox"    name="RelogFixBusyCb"       left="10"   width="150"   height="25" text="Periodic /fixbusy" />
+            <control progid="DecalControls.CheckBox"    name="RelogMoveCb"          left="10"   width="150"   height="25" text="Periodic movement" />--><!--
+        </control>
+      </page>
+
+      --><!--
+        <control progid="DecalControls.PushButton"  name="MyCoords"      left="5"   width="75" height="20" text="My Coords" />
+        <control progid="DecalControls.PushButton"  name="FixBusy"       left="85"  width="75" height="20" text="Fix Busy" />
+        --><!--
+    </control>
+  </control>
+</view>-->
+
+
+<view width="500" height="350" icon="pkRadar2.Images.icon.png">
+  <control progid="DecalControls.FixedLayout" name="Wrapper">
+      <control progid="DecalControls.Notebook" name="Tabs" >
+        <page label="PVP">
+          <control progid="DecalControls.Notebook" name="PvpTabs" >
+          <page label="Players">
+            <control progid="DecalControls.FixedLayout" name="TestLayout">
+              <control progid="DecalControls.StaticText" name="Test0HeaderName" left="0" top="0" width="60" height="15" text="Name" />
+              <control progid="DecalControls.StaticText" name="Test0HeaderCoords" left="60" top="0" width="95" height="15" text="Coordinates" />
+              <control progid="DecalControls.StaticText" name="Test0HeaderDist" left="155" top="0" width="40" height="15" text="Dist" />
+              <control progid="DecalControls.StaticText" name="Test0HeaderTarget" left="195" top="0" width="16" height="15" text="T" />
+              <control progid="DecalControls.StaticText" name="Test0HeaderYield" left="211" top="0" width="16" height="15" text="Y" />
+              <control progid="DecalControls.StaticText" name="Test0HeaderLock" left="227" top="0" width="16" height="15" text="L" />
+              <control progid="DecalControls.StaticText" name="Test0HeaderDebuffs" left="243" top="0" width="110" height="15" text="Debuffs" />
+              <control progid="DecalControls.StaticText" name="Test0HeaderDel" left="353" top="0" width="40" height="15" text="Del" />
+              <control progid="DecalControls.List" name="TestList0" left="0" top="15" >
+                <column progid="DecalControls.TextColumn" name="Test0Name"  fixedwidth="60"/>
+                <column progid="DecalControls.TextColumn" name="Test0XY" fixedwidth="95"/>
+                <column progid="DecalControls.TextColumn" name="Test0Dist" fixedwidth="40"/>
+                <column progid="DecalControls.IconColumn" name="Test0Call" fixedwidth="16"/>
+                <column progid="DecalControls.IconColumn" name="Test0Yield" fixedwidth="16"/>
+                <column progid="DecalControls.IconColumn" name="Test0Lock" fixedwidth="16"/>
+                <column progid="DecalControls.IconColumn" name="Test0Imp" fixedwidth="10" />
+                <column progid="DecalControls.IconColumn" name="Test0Acid" fixedwidth="10" />
+                <column progid="DecalControls.IconColumn" name="Test0Blade" fixedwidth="10" />
+                <column progid="DecalControls.IconColumn" name="Test0Bludg" fixedwidth="10" />
+                <column progid="DecalControls.IconColumn" name="Test0Cold" fixedwidth="10" />
+                <column progid="DecalControls.IconColumn" name="Test0Fire" fixedwidth="10" />
+                <column progid="DecalControls.IconColumn" name="Test0Light" fixedwidth="10" />
+                <column progid="DecalControls.IconColumn" name="Test0Pierce" fixedwidth="10" />
+                <column progid="DecalControls.IconColumn" name="Test0Vuln" fixedwidth="10" />
+                <column progid="DecalControls.IconColumn" name="Test0Coord" fixedwidth="10" />
+                <column progid="DecalControls.IconColumn" name="Test0Quick" fixedwidth="10" />
+                <column progid="DecalControls.IconColumn" name="Test0Del" fixedwidth="40" />
+                <column progid="DecalControls.TextColumn" name="Test0ID" />
+              </control>
+              <control progid="DecalControls.StaticText" name="Test1HeaderName" left="10" top="100" width="60" height="15" text="Name" />
+              <control progid="DecalControls.StaticText" name="Test1HeaderCoords" left="70" top="100" width="95" height="15" text="Coordinates" />
+              <control progid="DecalControls.StaticText" name="Test1HeaderDist" left="165" top="100" width="40" height="15" text="Dist" />
+              <control progid="DecalControls.StaticText" name="Test1HeaderHeal" left="205" top="100" width="16" height="15" text="H" />
+              <control progid="DecalControls.StaticText" name="Test1HeaderStam" left="221" top="100" width="16" height="15" text="S" />
+              <control progid="DecalControls.StaticText" name="Test1HeaderDel" left="315" top="100" width="16" height="15" text="Del" />
+              <control progid="DecalControls.List" name="TestList1" left="0" top="115" >
+                <column progid="DecalControls.TextColumn" name="Test1Name"  fixedwidth="60"/>
+                <column progid="DecalControls.TextColumn" name="Test1XY" fixedwidth="95"/>
+                <column progid="DecalControls.TextColumn" name="Test1Dist" fixedwidth="40"/>
+                <column progid="DecalControls.IconColumn" name="Test1Heal"  fixedwidth="16" />
+                <column progid="DecalControls.IconColumn" name="Test1Stam"  fixedwidth="16" />
+                <column progid="DecalControls.TextColumn" name="Test1Filler"  fixedwidth="78" />
+                <column progid="DecalControls.IconColumn" name="Test1Del" fixedwidth="16" />
+                <column progid="DecalControls.TextColumn" name="Test1ID" />
+              </control>
+              <control progid="DecalControls.StaticText"  name="EnemiesLabel"      left="5"   width="80"  height="20" text="Enemies # : "/>
+              <control progid="DecalControls.StaticText"  name="EnemiesNum"        left="85"   width="30"  height="20" text=""/>
+              <control progid="DecalControls.StaticText"  name="FriendsLabel"      left="115"   width="80"  height="20" text="Friends # : "/>
+              <control progid="DecalControls.StaticText"  name="FriendsNum"        left="195"   width="30"  height="20" text=""/>
+              <control progid="DecalControls.StaticText"  name="CoordsLabel"       left="225"   width="110"  height="20" text=""/>
+            </control>
+          </page>
+            
+            <page label="Pks">
+              <control progid="DecalControls.FixedLayout" name="PkLayout">
+                <control progid="DecalControls.StaticText" name="PkHeaderName" left="0" top="0" width="60" height="15" text="Name" />
+                <control progid="DecalControls.StaticText" name="PkHeaderCoords" left="60" top="0" width="95" height="15" text="Coordinates" />
+                <control progid="DecalControls.StaticText" name="PkHeaderDist" left="155" top="0" width="40" height="15" text="Dist" />
+                <control progid="DecalControls.StaticText" name="PkHeaderTarget" left="195" top="0" width="16" height="15" text="T" />
+                <control progid="DecalControls.StaticText" name="PkHeaderYield" left="211" top="0" width="16" height="15" text="Y" />
+                <control progid="DecalControls.StaticText" name="PkHeaderLock" left="227" top="0" width="16" height="15" text="L" />
+                <control progid="DecalControls.StaticText" name="PkHeaderDebuffs" left="243" top="0" width="110" height="15" text="Debuffs" />
+                <control progid="DecalControls.StaticText" name="PkHeaderDel" left="353" top="0" width="16" height="15" text="Del" />
+                <control progid="DecalControls.List" name="PkList" left="0" top="15" >
+                  <column progid="DecalControls.TextColumn" name="PkName"  fixedwidth="60"/>
+                  <column progid="DecalControls.TextColumn" name="PkXY" fixedwidth="95"/>
+                  <column progid="DecalControls.TextColumn" name="PkDist" fixedwidth="40"/>
+                  <column progid="DecalControls.IconColumn" name="PkCall" fixedwidth="16"/>
+                  <column progid="DecalControls.IconColumn" name="PkYield" fixedwidth="16"/>
+                  <column progid="DecalControls.IconColumn" name="PkLock" fixedwidth="16"/>
+                  <column progid="DecalControls.IconColumn" name="PkImp" fixedwidth="10" />
+                  <column progid="DecalControls.IconColumn" name="PkAcid" fixedwidth="10" />
+                  <column progid="DecalControls.IconColumn" name="PkBlade" fixedwidth="10" />
+                  <column progid="DecalControls.IconColumn" name="PkBludg" fixedwidth="10" />
+                  <column progid="DecalControls.IconColumn" name="PkCold" fixedwidth="10" />
+                  <column progid="DecalControls.IconColumn" name="PkFire" fixedwidth="10" />
+                  <column progid="DecalControls.IconColumn" name="PkLight" fixedwidth="10" />
+                  <column progid="DecalControls.IconColumn" name="PkPierce" fixedwidth="10" />
+                  <column progid="DecalControls.IconColumn" name="PkVuln" fixedwidth="10" />
+                  <column progid="DecalControls.IconColumn" name="PkCoord" fixedwidth="10" />
+                  <column progid="DecalControls.IconColumn" name="PkQuick" fixedwidth="10" />
+                  <column progid="DecalControls.IconColumn" name="PkDel" fixedwidth="16" />
+                  <column progid="DecalControls.TextColumn" name="PkID" />
+                </control>
+                <control progid="DecalControls.StaticText"  name="PkLabel"      left="5"   width="80"  height="20" text="Enemies # : "/>
+                <control progid="DecalControls.StaticText"  name="PkNum"        left="85"   width="30"  height="20" text=""/>
+              </control>
+            </page>
+            
+            <page label="Guild">
+              <control progid="DecalControls.FixedLayout" name="GuildLayout">
+                <control progid="DecalControls.StaticText" name="GuildHeaderName" left="0" top="0" width="60" height="15" text="Name" />
+                <control progid="DecalControls.StaticText" name="GuildHeaderCoords" left="60" top="0" width="95" height="15" text="Coordinates" />
+                <control progid="DecalControls.StaticText" name="GuildHeaderDist" left="155" top="0" width="40" height="15" text="Dist" />
+                <control progid="DecalControls.StaticText" name="GuildHeaderHeal" left="195" top="0" width="16" height="15" text="H" />
+                <control progid="DecalControls.StaticText" name="GuildHeaderStam" left="211" top="0" width="16" height="15" text="S" />
+                <control progid="DecalControls.StaticText" name="GuildHeaderDel" left="305" top="0" width="16" height="15" text="Del" />
+                <control progid="DecalControls.List" name="GuildList" left="0" top="15" >
+                  <column progid="DecalControls.TextColumn" name="GuildName"  fixedwidth="60"/>
+                  <column progid="DecalControls.TextColumn" name="GuildXY" fixedwidth="95"/>
+                  <column progid="DecalControls.TextColumn" name="GuildDist" fixedwidth="40"/>
+                  <column progid="DecalControls.IconColumn" name="GuildHeal"  fixedwidth="16" />
+                  <column progid="DecalControls.IconColumn" name="GuildStam"  fixedwidth="16" />
+                  <column progid="DecalControls.TextColumn" name="GuildFiller"  fixedwidth="78" />
+                  <column progid="DecalControls.IconColumn" name="GuildDel" fixedwidth="16" />
+                  <column progid="DecalControls.TextColumn" name="GuildID" />
+                </control>
+                <control progid="DecalControls.StaticText"  name="GuildLabel"      left="5"   width="80"  height="20" text="Friends # : "/>
+                <control progid="DecalControls.StaticText"  name="GuildNum"        left="85"   width="30"  height="20" text=""/>
+              </control>
+            </page>
+            
+            <page label="Corpse">
+              <control progid="DecalControls.FixedLayout" name="CorpseLayout">
+                <control progid="DecalControls.List" name="CorpseList" >
+                  <column progid="DecalControls.IconColumn" name="CorpseIcon"  fixedwidth="16" />
+                  <column progid="DecalControls.TextColumn" name="CorpseName"  fixedwidth="125"/>
+                  <column progid="DecalControls.TextColumn" name="CorpseXY" fixedwidth="80"/>
+                  <column progid="DecalControls.TextColumn" name="CorpseDist" fixedwidth="30"/>
+                  <column progid="DecalControls.IconColumn" name="CorpseDel" fixedwidth="16" />
+                  <column progid="DecalControls.TextColumn" name="CorpseID" />
+                </control>
+              </control>
+            </page>
+
+            <page label="Melee">
+              <control progid="DecalControls.FixedLayout" name="MeleeLayout">
+                <control progid="DecalControls.StaticText" name="MeleeHeaderWielder" left="5" top="0" width="100" height="15" text="Wielder" />
+                <control progid="DecalControls.StaticText" name="MeleeHeaderWeapon" left="105" top="0" width="110" height="15" text="Weapon" />
+                <control progid="DecalControls.StaticText" name="MeleeHeaderBL" left="215" top="0" width="25" height="15" text="BL" />
+                <control progid="DecalControls.StaticText" name="MeleeHeaderLB" left="240" top="0" width="25" height="15" text="LB" />
+                <control progid="DecalControls.StaticText" name="MeleeHeaderCoords" left="265" top="0" width="90" height="15" text="Coords" />
+                <control progid="DecalControls.StaticText" name="MeleeHeaderDist" left="355" top="0" width="50" height="15" text="Dist" />
+                <control progid="DecalControls.StaticText" name="MeleeHeaderDel" left="405" top="0" width="30" height="15" text="Del" />
+                <control progid="DecalControls.List" name="MeleeList" left="0" top="20" >
+                  <column progid="DecalControls.TextColumn" name="MeleeWielder" />
+                  <column progid="DecalControls.TextColumn" name="MeleeWeapon"  fixedwidth="110"/>
+                  <column progid="DecalControls.TextColumn" name="MeleeSpacer1" fixedwidth="15" />
+                  <column progid="DecalControls.IconColumn" name="MeleeBL" fixedwidth="25" />
+                  <column progid="DecalControls.IconColumn" name="MeleeLB" fixedwidth="25" />
+                  <column progid="DecalControls.TextColumn" name="MeleeSpacer2" fixedwidth="15" />
+                  <column progid="DecalControls.TextColumn" name="MeleeXY" fixedwidth="90"/>
+                  <column progid="DecalControls.TextColumn" name="MeleeDist" fixedwidth="50"/>
+                  <column progid="DecalControls.IconColumn" name="MeleeDel" fixedwidth="30" />
+                  <column progid="DecalControls.TextColumn" name="MeleeID" />
+                </control>
+              </control>
+            </page>
+
+            <page label="Death Timers">
+              <control progid="DecalControls.FixedLayout" name="DeathTimersLayout">
+                <control progid="DecalControls.List" name="DeathTimersList" >
+                  <column progid="DecalControls.IconColumn" name="DeathTimersIcon"  fixedwidth="16" />
+                  <column progid="DecalControls.TextColumn" name="DeathTimersName"  fixedwidth="125"/>
+                  <column progid="DecalControls.TextColumn" name="DeathTimersXY" fixedwidth="80"/>
+                  <column progid="DecalControls.TextColumn" name="DeathTimersDist" fixedwidth="30"/>
+                  <column progid="DecalControls.IconColumn" name="DeathTimersDel" fixedwidth="16" />
+                  <column progid="DecalControls.TextColumn" name="DeathTimersID" />
+                </control>
+              </control>
+            </page>
+            
+          </control>
+        </page>
+      
+        <page label="PVE">
+          <control progid="DecalControls.Notebook" name="PveTabs" >
+            <page label="Def">
+              <control progid="DecalControls.FixedLayout" name="DefinedLayout">
+                <control progid="DecalControls.List" name="DefinedList" >
+                  <column progid="DecalControls.IconColumn" name="DefinedItemIcon"  fixedwidth="16" />
+                  <column progid="DecalControls.TextColumn" name="DefinedItemName"  fixedwidth="125"/>
+                  <column progid="DecalControls.TextColumn" name="DefinedItemXY" fixedwidth="80"/>
+                  <column progid="DecalControls.TextColumn" name="DefinedItemDist" fixedwidth="30"/>
+                  <column progid="DecalControls.IconColumn" name="DefinedItemDel" fixedwidth="16" />
+                  <column progid="DecalControls.TextColumn" name="DefinedItemID" />
+                </control>
+              </control>
+            </page>
+
+            <page label="Mobs">
+              <control progid="DecalControls.FixedLayout" name="MonsterLayout">
+                <control progid="DecalControls.List" name="MonsterList" >
+                  <column progid="DecalControls.IconColumn" name="MonsterIcon"  fixedwidth="16" />
+                  <column progid="DecalControls.TextColumn" name="MonsterName"  fixedwidth="125"/>
+                  <column progid="DecalControls.TextColumn" name="MonsterXY" fixedwidth="80"/>
+                  <column progid="DecalControls.TextColumn" name="MonsterDist" fixedwidth="30"/>
+                  <column progid="DecalControls.IconColumn" name="MonsterDel" fixedwidth="16" />
+                  <column progid="DecalControls.TextColumn" name="MonsterID" />
+                </control>
+              </control>
+            </page>
+
+            <page label="Port">
+              <control progid="DecalControls.FixedLayout" name="PortalLayout">
+                <control progid="DecalControls.List" name="PortalList" >
+                  <column progid="DecalControls.IconColumn" name="CorpseIcon"  fixedwidth="16" />
+                  <column progid="DecalControls.TextColumn" name="CorpseName"  fixedwidth="125"/>
+                  <column progid="DecalControls.TextColumn" name="CorpseXY" fixedwidth="80"/>
+                  <column progid="DecalControls.TextColumn" name="CorpseDist" fixedwidth="30"/>
+                  <column progid="DecalControls.IconColumn" name="CorpseDel" fixedwidth="16" />
+                  <column progid="DecalControls.TextColumn" name="CorpseID" />
+                </control>
+              </control>
+            </page>
+
+            <page label="NPCs">
+              <control progid="DecalControls.FixedLayout" name="NPCLayout">
+                <control progid="DecalControls.List" name="NPCList"  >
+                  <column progid="DecalControls.IconColumn" name="NPCIcon"  fixedwidth="16" />
+                  <column progid="DecalControls.TextColumn" name="NPCName"  fixedwidth="125"/>
+                  <column progid="DecalControls.TextColumn" name="NPCXY" fixedwidth="80"/>
+                  <column progid="DecalControls.TextColumn" name="NPCDist" fixedwidth="30"/>
+                  <column progid="DecalControls.IconColumn" name="NPCDel" fixedwidth="16" />
+                  <column progid="DecalControls.TextColumn" name="NPCID" />
+                </control>
+              </control>
+            </page>
+          </control>
+        </page>
+        
+        <page label="Config">
+          <control progid="DecalControls.Notebook" name="ConfigTabs" >
+            <page label="Settings">
+              <control progid="DecalControls.FixedLayout" name="SettingLayout">
+                <control progid="DecalControls.List" name="SettingList" >
+                  <column progid="DecalControls.TextColumn" name="SettingItemName" fixedwidth="125" />
+                  <column progid="DecalControls.TextColumn" name="SettingItemClass" fixedwidth="75" />
+                  <column progid="DecalControls.TextColumn" name="SettingItemExact" fixedwidth="16" />
+                  <column progid="DecalControls.IconColumn" name="SettingDelete" fixedwidth="16" />
+                  <column progid="DecalControls.TextColumn" name="DefinedItemID" />
+                </control>
+                <control progid="DecalControls.StaticText"  name="ObjClassLbl"      left="10"   width="108"  height="25" text="Class"/>
+                <control progid="DecalControls.Choice"      name="ObjClass"         left="10"   width="238" height="25" />
+                <control progid="DecalControls.StaticText"  name="CustomNameTxtLbl" left="10"   width="108"  height="25" text="Name" />
+                <control progid="DecalControls.Edit"        name="CustomNameTxt"    left="10"   width="238" height="20" />
+                <control progid="DecalControls.CheckBox"    name="ExactChk"         left="265"  width="50"  height="20" text="Exact" />
+                <control progid="DecalControls.PushButton"  name="AddSelected"      left="10"   width="75" height="20" text="Add Selected" />
+                <control progid="DecalControls.PushButton"  name="AddCustom"        left="87"   width="75" height="20" text="Add Custom" />
+                <control progid="DecalControls.PushButton"  name="Rescan"           left="162"  width="75" height="20" text="Rescan" />
+                <control progid="DecalControls.PushButton"  name="Reload"           left="237"  width="75" height="20" text="Reload" />
+                <control progid="DecalControls.CheckBox"    name="Mark"             left="10"   width="100"  height="20" text="Use Markers" />
+                <control progid="DecalControls.CheckBox"    name="Beeper"           left="110"  width="100"  height="20" text="Use Alert" />
+                <control progid="DecalControls.CheckBox"    name="Pointer"          left="10"   width="100"  height="20" text="Use Pointer" />
+                <control progid="DecalControls.CheckBox"    name="TargetHUD"        left="210"  width="120"  height="20" text="Target HUD" />
+                <control progid="DecalControls.CheckBox"    name="PkAlert"          left="110"  width="100"  height="20" text="Pk Alerts" />
+                <control progid="DecalControls.CheckBox"    name="DebuffIcons"      left="210"  width="120"  height="20" text="Debuff Icons" />
+              </control>
+            </page>
+
+            <page label="Relog">
+              <control progid="DecalControls.FixedLayout" name="RelogLayout">
+                <control progid="DecalControls.CheckBox"    name="RelogEnableCb"        left="10"   top="5"     width="140"   height="25" text="Relog Enable" />
+                <control progid="DecalControls.StaticText"  name="RelogRange"           left="10"   top="35"    width="50"    height="25" text="Range"/>
+                <control progid="DecalControls.Edit"        name="RelogRangeValue"      left="65"   top="35"    width="55"    height="20" />
+                <control progid="DecalControls.StaticText"  name="RelogInterval"        left="150"  top="35"    width="55"    height="25" text="Interval"/>
+                <control progid="DecalControls.Edit"        name="RelogIntervalValue"   left="210"  top="35"    width="45"    height="20" />
+                <control progid="DecalControls.CheckBox"    name="RelogRemoteLogCb"     left="10"   top="65"    width="140"   height="25" text="Remote Log"/>
+                <control progid="DecalControls.CheckBox"    name="RelogLowCompCb"       left="150"  top="65"    width="140"   height="25" text="Log on low comps" />
+                <control progid="DecalControls.CheckBox"    name="RelogVitaeCb"         left="150"  top="95"    width="140"   height="25" text="Log on Vitae" />
+                <control progid="DecalControls.CheckBox"    name="RelogDeathCb"         left="10"   top="95"    width="140"   height="25" text="Log on death" />
+                <control progid="DecalControls.CheckBox"    name="RelogDeathAnnounceCb" left="150"  top="125"   width="140"   height="25" text="Announce Death in /a" />
+                <control progid="DecalControls.StaticText"  name="RelogMeleeMacro"      left="10"   top="155"   width="160"   height="25" text="-- Macro Options --" />
+                <control progid="DecalControls.CheckBox"    name="RelogFixBusyCb"       left="10"   top="185"   width="140"   height="25" text="Periodic /fixbusy" />
+                <control progid="DecalControls.CheckBox"    name="RelogMoveCb"          left="150"  top="185"   width="140"   height="25" text="Periodic move" />
+                <control progid="DecalControls.CheckBox"    name="RelogSpinCb"          left="10"   top="215"   width="140"   height="25" text="Periodic Spin" />
+                <control progid="DecalControls.CheckBox"    name="RelogFellowTabCb"     left="150"  top="215"   width="140"   height="25" text="Fellow Tab Open" />
+                <control progid="DecalControls.CheckBox"    name="RelogMeleeToSpeedCb"  left="10"   top="245"   width="140"   height="25" text="Set Melee to Speed" />
+              </control>
+            </page>
+
+            <page label="Override">
+              <control progid="DecalControls.FixedLayout" name="OverrideLayout">
+                <control progid="DecalControls.StaticText"  name="OverrideInfoLbl"      left="10"   top="5"     width="300"   height="20" text="Remote Logout - Trusted Players" />
+                <control progid="DecalControls.StaticText"  name="OverridePlayerLbl"    left="10"   top="30"    width="80"    height="20" text="Player Name:" />
+                <control progid="DecalControls.Edit"        name="OverridePlayerTxt"    left="90"   top="30"    width="140"   height="20" />
+                <control progid="DecalControls.PushButton"  name="OverrideLogBtn"       left="235"  top="30"    width="75"    height="20" text="Send Logout" />
+                <control progid="DecalControls.StaticText"  name="OverrideTrustedLbl"   left="10"   top="55"    width="300"   height="20" text="Trusted Players (can use /override commands):" />
+                <control progid="DecalControls.List"        name="OverrideTrustedList"  left="10"   top="80"    width="310"   height="80" >
+                  <column progid="DecalControls.TextColumn" name="OverrideName"      fixedwidth="150" />
+                  <column progid="DecalControls.TextColumn" name="OverrideDateAdded" fixedwidth="100" />
+                  <column progid="DecalControls.IconColumn" name="OverrideDelete"    fixedwidth="16" />
+                </control>
+              </control>
+            </page>
+
+            <page label="Advanced">
+              <control progid="DecalControls.FixedLayout" name="AdvancedLayout">
+                <control progid="DecalControls.StaticText"  name="AdvancedHeader"       left="10"   top="10"    width="300"   height="20" text="Advanced Detection Features" />
+                <control progid="DecalControls.CheckBox"    name="WarDetect"            left="10"   top="40"    width="200"   height="25" text="Enable War Spell Detection" />
+                <control progid="DecalControls.CheckBox"    name="DebuffLogging"        left="10"   top="70"    width="200"   height="25" text="Enable Debuff Logging" />
+                <control progid="DecalControls.CheckBox"    name="RelogTier3RareCb"     left="10"   top="100"   width="200"   height="25" text="Log on Tier 3+ Rare" />
+                <control progid="DecalControls.CheckBox"    name="TugakDetect"          left="10"   top="130"   width="200"   height="25" text="Enable Tugak Detection" />
+                <control progid="DecalControls.CheckBox"    name="PkTagNotify"          left="10"   top="155"   width="200"   height="25" text="Enable PK Tag Notification" />
+
+                <control progid="DecalControls.StaticText"  name="PortalTrackHeader"    left="10"   top="190"   width="200"   height="20" text="Portal/Recall Tracking" />
+                <control progid="DecalControls.CheckBox"    name="PortalTrackEnabled"   left="20"   top="210"   width="200"   height="25" text="Track Player Portals/Recalls" />
+                <control progid="DecalControls.CheckBox"    name="PortalTrackToSelf"    left="30"   top="235"   width="200"   height="25" text="Announce to /t (yourself)" />
+                <control progid="DecalControls.CheckBox"    name="PortalTrackToAlleg"   left="30"   top="255"   width="200"   height="25" text="Announce to /a (allegiance)" />
+                <control progid="DecalControls.CheckBox"    name="PortalTrackToFellow"  left="30"   top="275"   width="200"   height="25" text="Announce to /f (fellowship)" />
+
+                <control progid="DecalControls.StaticText"  name="SoundAlertsHeader"    left="10"   top="310"   width="200"   height="20" text="Sound Alert Options" />
+                <control progid="DecalControls.CheckBox"    name="TugakSoundEnabled"    left="20"   top="330"   width="200"   height="25" text="Tugak Alert Sound" />
+                <control progid="DecalControls.CheckBox"    name="TargetLockedSoundEnabled" left="20"   top="355"   width="200"   height="25" text="Target Locked Sound" />
+                <control progid="DecalControls.CheckBox"    name="WarDetectSoundEnabled" left="20"   top="375"   width="200"   height="25" text="War Detect Sound" />
+
+                <control progid="DecalControls.StaticText"  name="YieldSpellLabel"      left="10"   top="405"   width="100"   height="20" text="Yield Spell ID:" />
+                <control progid="DecalControls.Edit"        name="YieldSpellIDTextBox"  left="115"  top="403"   width="80"    height="20" />
+
+                <control progid="DecalControls.StaticText"  name="DeathTimerLabel"      left="10"   top="435"   width="130"   height="20" text="Death Timer (minutes):" />
+                <control progid="DecalControls.Edit"        name="DeathTimerTextBox"    left="145"  top="433"   width="50"    height="20" />
+
+                <control progid="DecalControls.StaticText"  name="AdvancedNote"         left="10"   top="465"   width="450"   height="80" text="Note: Portal/Recall Tracking announces when players disappear via portal/recall with their destination. War Detection alerts when hostile spells are cast at you. Debuff Logging writes all debuffs to C:\Games\pkRadar_debuffs.txt. Tugak Detection alerts and visual. PK Tag Notification displays countdown timers and D3D text when PK-tagged. Death Timer can be customized for different server configurations." />
+              </control>
+            </page>
+          </control>
+        </page>
+        <page label="CheatCentral">
+          <control progid="DecalControls.FixedLayout" name="CheatCentral">
+            <control progid="DecalControls.CheckBox"    name="Option1"            left="10"   top="5"     width="140"  height="25" text="/Cloak" />
+            <control progid="DecalControls.CheckBox"    name="Option2"            left="150"  top="5"     width="140" height="25" text="Enable Picker" />
+            <control progid="DecalControls.CheckBox"    name="Option3"            left="10"   top="35"    width="140"  height="25" text="Enable /Tele" />
+            <control progid="DecalControls.CheckBox"    name="Option4"            left="150"  top="35"    width="140" height="25" text="All Elemental Augs" />
+            <control progid="DecalControls.CheckBox"    name="Option5"            left="10"   top="65"    width="140"  height="25" text="Auto Fastcast" />
+            <control progid="DecalControls.CheckBox"    name="Option6"            left="150"  top="65"    width="140" height="25" text="Auto Animation Break" />
+            <control progid="DecalControls.CheckBox"    name="Option7"            left="10"   top="95"    width="140"  height="25" text="Auto Dodge Wars" />
+            <control progid="DecalControls.CheckBox"    name="Option8"            left="150"  top="95"    width="140" height="25" text="Never Fail Tinkering" />
+            <control progid="DecalControls.CheckBox"    name="Option9"            left="10"   top="125"   width="140"  height="25" text="Disable Cast Radius" />
+            <control progid="DecalControls.CheckBox"    name="Option10"           left="150"  top="125"   width="140" height="25" text="+10 Damage Resist" />
+            <control progid="DecalControls.CheckBox"    name="Option11"           left="10"   top="155"   width="140"  height="25" text="+10 Damage Rating" />
+            <control progid="DecalControls.CheckBox"    name="Option12"           left="150"  top="155"   width="140" height="25" text="Crash Enemy Client" />
+            <control progid="DecalControls.CheckBox"    name="Option13"           left="10"   top="185"   width="140"  height="25" text="Auto Glitch Run" />
+            <control progid="DecalControls.CheckBox"    name="Option14"           left="150"  top="185"   width="140" height="25" text="/Godmode" />
+            <control progid="DecalControls.CheckBox"    name="Option15"           left="10"   top="215"   width="140"  height="25" text="+900 Run Skill" />
+            <control progid="DecalControls.CheckBox"    name="Option16"           left="150"  top="215"   width="140" height="25" text="Require Comps Off" />
+            <control progid="DecalControls.CheckBox"    name="Option17"           left="10"   top="245"   width="140"  height="25" text="Thirst Players" />
+            <control progid="DecalControls.CheckBox"    name="Option18"           left="150"  top="245"   width="140" height="25" text="Dupe Item" />
+            <control progid="DecalControls.CheckBox"    name="Option19"           left="10"   top="275"   width="140"  height="25" text="Unlimited Accounts" />
+            <control progid="DecalControls.CheckBox"    name="Option20"           left="150"  top="275"   width="140" height="25" text="Ignore Force Materialize" />
+            <control progid="DecalControls.CheckBox"    name="Option21"           left="10"   top="305"   width="250"  height="25" text="/GrantXp Enabled" />
+            <!--<control progid="DecalControls.CheckBox"    name="Option22"            left="150"   width="140" height="25" text="Announce Death in /a" />
+            <control progid="DecalControls.CheckBox"    name="Option23"            left="10"   width="100"  height="25" text="Invisible on login" />
+            <control progid="DecalControls.CheckBox"    name="Option24"            left="150"   width="140" height="25" text="Announce Death in /a" />-->
+          </control>
+        </page>
+      </control>
+    <!--<control progid="DecalControls.PushButton"  name="Coords"       left="200"  width="40" height="10" text="Coords" />
+    <control progid="DecalControls.PushButton"  name="Prep"         left="240"  width="40" height="10" text="Prep" />-->
+  </control>
+</view>
+

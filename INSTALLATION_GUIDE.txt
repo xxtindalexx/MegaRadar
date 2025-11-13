@@ -1,0 +1,158 @@
+===============================================================================
+                        MegaRadar Plugin v2.0.0.0
+                         Quick Installation Guide
+===============================================================================
+
+Follow these steps to install MegaRadar successfully:
+
+===============================================================================
+STEP 1: UNBLOCK ALL DLL FILES (CRITICAL!)
+===============================================================================
+
+⚠️ IMPORTANT: This is the #1 reason plugins fail to register! ⚠️
+
+OPTION A - Use the Automatic Script (RECOMMENDED):
+---------------------------------------------------
+1. Right-click "UNBLOCK_ALL_DLLS.ps1" in this folder
+2. Select "Run with PowerShell"
+3. Wait for the script to finish (it will unblock all DLLs)
+4. Press any key to close the window
+
+OPTION B - Manual Method:
+--------------------------
+For EACH .dll file in this folder:
+1. Right-click the file
+2. Select "Properties"
+3. At the bottom, check the "Unblock" checkbox
+4. Click "Apply" then "OK"
+
+Files to unblock:
+  ✓ MegaRadar.dll
+  ✓ VirindiViewService.dll (if included)
+
+
+===============================================================================
+STEP 2: COPY FILES TO DECAL PLUGINS FOLDER
+===============================================================================
+
+Copy these files to your Decal plugins folder:
+  - MegaRadar.dll
+  - VirindiViewService.dll (if not already there)
+
+Common Decal plugin locations:
+  • C:\Program Files (x86)\Decal 3.0\Plugins\
+  • C:\Games\Decal Plugins\
+  • [Your custom location]
+
+
+===============================================================================
+STEP 3: REGISTER THE PLUGIN IN DECAL
+===============================================================================
+
+1. Open Decal (or Asheron's Call with Decal)
+2. Click the "Add" button in Decal
+3. Browse to MegaRadar.dll
+4. Select it and click "Open"
+5. MegaRadar should now appear in your plugins list
+
+
+===============================================================================
+STEP 4: ENABLE THE PLUGIN
+===============================================================================
+
+1. Check the checkbox next to "MegaRadar" in Decal
+2. Click "Go" to launch Asheron's Call
+3. Once in-game, open the MegaRadar window from VVS bar
+
+
+===============================================================================
+TROUBLESHOOTING: PLUGIN WON'T REGISTER?
+===============================================================================
+
+If you get an error when trying to register:
+
+1. Make sure you ran UNBLOCK_ALL_DLLS.ps1 first!
+2. Check that .NET Framework 4.7.2 or higher is installed
+3. Try running Decal as Administrator
+4. Disable antivirus temporarily during installation
+5. Read TROUBLESHOOTING.txt for detailed solutions
+
+
+===============================================================================
+REQUIREMENTS
+===============================================================================
+
+✓ Asheron's Call (retail or emulator)
+✓ Decal 3.0 or higher
+✓ .NET Framework 4.7.2 or higher
+✓ VirindiViewService.dll (included or from Virindi Bundle)
+
+
+===============================================================================
+FIRST TIME SETUP
+===============================================================================
+
+After launching MegaRadar for the first time:
+
+1. Configure your PK logout range on the Config tab
+2. Add friends to the Friend List so they don't trigger alerts
+3. Enable detection features on the Advanced page:
+   - War Spell Detection
+   - PK Tag Notification
+   - Tugak Detection
+   - Debuff Logging
+   - Portal/Recall Tracking
+4. Position the MiniHud where you want it
+
+
+===============================================================================
+QUICK REFERENCE
+===============================================================================
+
+Main Features:
+  • PK Detection & Auto-Logout
+  • Friend/Enemy List Management
+  • PK Tag Countdown Timers (20 seconds)
+  • Death Timer Display (configurable duration)
+  • War Spell Detection (75+ hostile spells)
+  • Portal/Recall Tracking with Location Names
+  • Debuff Tracking & Logging (75+ debuffs)
+  • MiniHud with 27 Quick-Cast Buttons
+  • Melee Weapon Tracking
+  • Tugak Detection
+  • Vitae Logout (configurable threshold)
+
+Useful Commands:
+  /addpk <name>        - Add player to PK list
+  /addfriend <name>    - Add player to friends list
+  /coords              - Announce your location
+  /override add <name> - Add trusted player for remote logout
+  /setrange <distance> - Set PK detection range
+  /MegaRadar Help      - Show all commands
+
+
+===============================================================================
+GETTING HELP
+===============================================================================
+
+• Read ReadMe.txt for complete feature documentation
+• Read TROUBLESHOOTING.txt if you have installation issues
+• Discord: xxTindalexx
+• Version: 2.0.0.0
+
+
+===============================================================================
+IMPORTANT NOTES
+===============================================================================
+
+⚠️ The CheatCentral page is a JOKE! All options are fake and display
+   troll achievement messages. Don't expect them to actually work! 😄
+
+⚠️ Always unblock DLL files before copying them to Decal folder!
+
+⚠️ If you update MegaRadar, you must unblock the new version too!
+
+
+===============================================================================
+Thank you for using MegaRadar!
+===============================================================================

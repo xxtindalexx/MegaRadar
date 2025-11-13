@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<view width="250" height="260" resizable="true">
+  <control progid="DecalControls.FixedLayout" name="MiniHudWrapper" icon="pkRadar3.Images.icon.png">
+    <control progid="DecalControls.StaticText" name="MiniHudTitle" left="5" top="5" width="150" height="15" text="Debuff Caster" />
+
+    <!-- Row 1: Strength, Endurance, Coordination, Quickness, Focus, Willpower -->
+    <control progid="DecalControls.StaticText" name="Lbl1" left="10"  top="23" width="24" height="12" text="Str"   align="center" />
+    <control progid="DecalControls.PushButton" name="Btn1"  left="10"  top="35" width="24" height="24" text="" />
+
+    <control progid="DecalControls.StaticText" name="Lbl2" left="50"  top="23" width="24" height="12" text="End"   align="center" />
+    <control progid="DecalControls.PushButton" name="Btn2"  left="50"  top="35" width="24" height="24" text="" />
+
+    <control progid="DecalControls.StaticText" name="Lbl3" left="86"  top="23" width="32" height="12" text="Coord" align="center" />
+    <control progid="DecalControls.PushButton" name="Btn3"  left="90"  top="35" width="24" height="24" text="" />
+
+    <control progid="DecalControls.StaticText" name="Lbl4" left="126" top="23" width="32" height="12" text="Quick" align="center" />
+    <control progid="DecalControls.PushButton" name="Btn4"  left="130" top="35" width="24" height="24" text="" />
+
+    <control progid="DecalControls.StaticText" name="Lbl5" left="166" top="23" width="32" height="12" text="Focus" align="center" />
+    <control progid="DecalControls.PushButton" name="Btn5"  left="170" top="35" width="24" height="24" text="" />
+
+    <control progid="DecalControls.StaticText" name="Lbl6" left="208" top="23" width="28" height="12" text="Will"  align="center" />
+    <control progid="DecalControls.PushButton" name="Btn6"  left="210" top="35" width="24" height="24" text="" />
+
+    <!-- Row 2: Drain, Drain, Drain, Exhaustion, Fester, Sprint -->
+    <control progid="DecalControls.StaticText" name="Lbl7" left="6"   top="65" width="32" height="12" text="Drain" align="center" />
+    <control progid="DecalControls.PushButton" name="Btn7"  left="10"  top="77" width="24" height="24" text="" />
+
+    <control progid="DecalControls.StaticText" name="Lbl8" left="46"  top="65" width="32" height="12" text="Drain" align="center" />
+    <control progid="DecalControls.PushButton" name="Btn8"  left="50"  top="77" width="24" height="24" text="" />
+
+    <control progid="DecalControls.StaticText" name="Lbl9" left="86"  top="65" width="32" height="12" text="Drain" align="center" />
+    <control progid="DecalControls.PushButton" name="Btn9"  left="90"  top="77" width="24" height="24" text="" />
+
+    <control progid="DecalControls.StaticText" name="Lbl10" left="130" top="65" width="24" height="12" text="Exh"   align="center" />
+    <control progid="DecalControls.PushButton" name="Btn10" left="130" top="77" width="24" height="24" text="" />
+
+    <control progid="DecalControls.StaticText" name="Lbl11" left="164" top="65" width="36" height="12" text="Fester" align="center" />
+    <control progid="DecalControls.PushButton" name="Btn11" left="170" top="77" width="24" height="24" text="" />
+
+    <control progid="DecalControls.StaticText" name="Lbl12" left="204" top="65" width="36" height="12" text="Sprint" align="center" />
+    <control progid="DecalControls.PushButton" name="Btn12" left="210" top="77" width="24" height="24" text="" />
+
+    <!-- Row 3: Magic D, Melee D, Missile D, Creature, Life, War -->
+    <control progid="DecalControls.StaticText" name="Lbl13" left="8"   top="107" width="28" height="12" text="MagD"  align="center" />
+    <control progid="DecalControls.PushButton" name="Btn13" left="10"  top="119" width="24" height="24" text="" />
+
+    <control progid="DecalControls.StaticText" name="Lbl14" left="48"  top="107" width="28" height="12" text="MelD"  align="center" />
+    <control progid="DecalControls.PushButton" name="Btn14" left="50"  top="119" width="24" height="24" text="" />
+
+    <control progid="DecalControls.StaticText" name="Lbl15" left="88"  top="107" width="28" height="12" text="MisD"  align="center" />
+    <control progid="DecalControls.PushButton" name="Btn15" left="90"  top="119" width="24" height="24" text="" />
+
+    <control progid="DecalControls.StaticText" name="Lbl16" left="126" top="107" width="32" height="12" text="Creat" align="center" />
+    <control progid="DecalControls.PushButton" name="Btn16" left="130" top="119" width="24" height="24" text="" />
+
+    <control progid="DecalControls.StaticText" name="Lbl17" left="170" top="107" width="24" height="12" text="Life"  align="center" />
+    <control progid="DecalControls.PushButton" name="Btn17" left="170" top="119" width="24" height="24" text="" />
+
+    <control progid="DecalControls.StaticText" name="Lbl18" left="210" top="107" width="24" height="12" text="War"   align="center" />
+    <control progid="DecalControls.PushButton" name="Btn18" left="210" top="119" width="24" height="24" text="" />
+
+    <!-- Row 4: Acid, Blade, Bludge, Fire, Frost, Imp -->
+    <control progid="DecalControls.StaticText" name="Lbl19" left="8"   top="149" width="28" height="12" text="Acid"  align="center" />
+    <control progid="DecalControls.PushButton" name="Btn19" left="10"  top="161" width="24" height="24" text="" />
+
+    <control progid="DecalControls.StaticText" name="Lbl20" left="46"  top="149" width="32" height="12" text="Blade" align="center" />
+    <control progid="DecalControls.PushButton" name="Btn20" left="50"  top="161" width="24" height="24" text="" />
+
+    <control progid="DecalControls.StaticText" name="Lbl21" left="84"  top="149" width="36" height="12" text="Bludge" align="center" />
+    <control progid="DecalControls.PushButton" name="Btn21" left="90"  top="161" width="24" height="24" text="" />
+
+    <control progid="DecalControls.StaticText" name="Lbl22" left="128" top="149" width="28" height="12" text="Fire"  align="center" />
+    <control progid="DecalControls.PushButton" name="Btn22" left="130" top="161" width="24" height="24" text="" />
+
+    <control progid="DecalControls.StaticText" name="Lbl23" left="166" top="149" width="32" height="12" text="Frost" align="center" />
+    <control progid="DecalControls.PushButton" name="Btn23" left="170" top="161" width="24" height="24" text="" />
+
+    <control progid="DecalControls.StaticText" name="Lbl24" left="210" top="149" width="24" height="12" text="Imp"   align="center" />
+    <control progid="DecalControls.PushButton" name="Btn24" left="210" top="161" width="24" height="24" text="" />
+
+    <!-- Row 5: Light, Pierce, Harm -->
+    <control progid="DecalControls.StaticText" name="Lbl25" left="6"   top="191" width="32" height="12" text="Light" align="center" />
+    <control progid="DecalControls.PushButton" name="Btn25" left="10"  top="203" width="24" height="24" text="" />
+
+    <control progid="DecalControls.StaticText" name="Lbl26" left="44"  top="191" width="36" height="12" text="Pierce" align="center" />
+    <control progid="DecalControls.PushButton" name="Btn26" left="50"  top="203" width="24" height="24" text="" />
+
+    <control progid="DecalControls.StaticText" name="Lbl27" left="86"  top="191" width="32" height="12" text="Harm" align="center" />
+    <control progid="DecalControls.PushButton" name="Btn27" left="90"  top="203" width="24" height="24" text="" />
+  </control>
+</view>

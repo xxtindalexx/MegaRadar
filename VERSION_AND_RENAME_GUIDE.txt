@@ -1,0 +1,327 @@
+===============================================================================
+                    VERSION UPDATE & RENAME GUIDE
+                    pkRadar 1.4.5.1 → MegaRadar 2.0.0.0
+===============================================================================
+
+IMPORTANT: Create a backup before starting!
+Backup command: See bottom of this file
+
+===============================================================================
+PART 1: VERSION UPDATE (1.4.5.1 → 2.0.0.0)
+===============================================================================
+
+STEP 1: Update AssemblyInfo.cs
+-------------------------------
+File: Properties\AssemblyInfo.cs
+
+Change Line 15:
+  OLD: [assembly: AssemblyFileVersion("1.4.5.1")]
+  NEW: [assembly: AssemblyFileVersion("2.0.0.0")]
+
+Change Line 16:
+  OLD: [assembly: AssemblyVersion("1.4.5.1")]
+  NEW: [assembly: AssemblyVersion("2.0.0.0")]
+
+STEP 2: Update ReadMe.txt
+--------------------------
+File: ReadMe.txt
+
+Change Line 435:
+  OLD: Version: 1.6.0.0
+  NEW: Version: 2.0.0.0
+
+
+===============================================================================
+PART 2: RENAME pkRadar → MegaRadar
+===============================================================================
+
+SECTION A: PROJECT CONFIGURATION
+---------------------------------
+
+STEP 3: Update Project File
+----------------------------
+File: pkRadar(5).csproj
+
+Change Line 3:
+  OLD: <AssemblyName>pkRadar</AssemblyName>
+  NEW: <AssemblyName>MegaRadar</AssemblyName>
+
+Change Lines 21-24 (Embedded Resources):
+  OLD: <EmbeddedResource Include="pkRadar.Views.MainView.xml" LogicalName="pkRadar.Views.MainView.xml" />
+  NEW: <EmbeddedResource Include="MegaRadar.Views.MainView.xml" LogicalName="MegaRadar.Views.MainView.xml" />
+
+  OLD: <EmbeddedResource Include="pkRadar.Views.MiniHudView.xml" LogicalName="pkRadar.Views.MiniHudView.xml" />
+  NEW: <EmbeddedResource Include="MegaRadar.Views.MiniHudView.xml" LogicalName="MegaRadar.Views.MiniHudView.xml" />
+
+  OLD: <EmbeddedResource Include="pkRadar2.Images.icon.png" LogicalName="pkRadar2.Images.icon.png" />
+  NEW: <EmbeddedResource Include="MegaRadar.Images.icon.png" LogicalName="MegaRadar.Images.icon.png" />
+
+  OLD: <EmbeddedResource Include="pkRadar3.Images.icon.png" LogicalName="pkRadar3.Images.icon.png" />
+  NEW: <EmbeddedResource Include="MegaRadar.Images.icon2.png" LogicalName="MegaRadar.Images.icon2.png" />
+
+Change Lines 17-20 (None Remove):
+  OLD: <None Remove="pkRadar.Views.MainView.xml" />
+  NEW: <None Remove="MegaRadar.Views.MainView.xml" />
+
+  OLD: <None Remove="pkRadar.Views.MiniHudView.xml" />
+  NEW: <None Remove="MegaRadar.Views.MiniHudView.xml" />
+
+  OLD: <None Remove="pkRadar2.Images.icon.png" />
+  NEW: <None Remove="MegaRadar.Images.icon.png" />
+
+  OLD: <None Remove="pkRadar3.Images.icon.png" />
+  NEW: <None Remove="MegaRadar.Images.icon2.png" />
+
+
+STEP 4: Update AssemblyInfo.cs (Names)
+---------------------------------------
+File: Properties\AssemblyInfo.cs
+
+Change Line 6:
+  OLD: [assembly: AssemblyTitle("pkRadar4")]
+  NEW: [assembly: AssemblyTitle("MegaRadar")]
+
+Change Line 10:
+  OLD: [assembly: AssemblyProduct("pkRadar4")]
+  NEW: [assembly: AssemblyProduct("MegaRadar")]
+
+
+SECTION B: RENAME PHYSICAL FILES
+---------------------------------
+
+STEP 5: Rename XML View Files
+------------------------------
+Rename: pkRadar.Views.MainView.xml
+     To: MegaRadar.Views.MainView.xml
+
+Rename: pkRadar.Views.MiniHudView.xml
+     To: MegaRadar.Views.MiniHudView.xml
+
+STEP 6: Rename Icon Files
+--------------------------
+Rename: pkRadar2.Images.icon.png
+     To: MegaRadar.Images.icon.png
+
+Rename: pkRadar3.Images.icon.png
+     To: MegaRadar.Images.icon2.png
+
+
+SECTION C: UPDATE SOURCE CODE
+------------------------------
+
+STEP 7: Update All Namespace Declarations
+------------------------------------------
+Find and replace in ALL .cs files:
+  FIND: namespace pkRadar
+  REPLACE: namespace MegaRadar
+
+Affected files (29 total):
+  - pkRadar\PluginCore.cs
+  - pkRadar\LocationManager.cs
+  - pkRadar\PkTimers.cs
+  - pkRadar\WarSpellDetector.cs
+  - pkRadar\TargetInfo.cs
+  - pkRadar\Drawing.cs
+  - pkRadar\FloatingText.cs
+  - pkRadar\DebuffBitmap.cs
+  - pkRadar\DebuffedObject.cs
+  - pkRadar\DebuffEffectValues.cs
+  - pkRadar\DebuffIcons.cs
+  - pkRadar\DebuffInfo.cs
+  - pkRadar\DebuffSpellIds.cs
+  - pkRadar\DebuffSpellWords.cs
+  - pkRadar\DebuffTimes.cs
+  - pkRadar.Properties\Resources.cs
+  - pkRadar.Data\ChatInterface.cs
+  - pkRadar.Data\DeathInfo.cs
+  - pkRadar.Data\Debug_Levels.cs
+  - pkRadar.Data\Debug_Modules.cs
+  - pkRadar.Data\Entry.cs
+  - pkRadar.Data\GameEventType.cs
+  - pkRadar.Data\MessageType.cs
+  - pkRadar.Data\UI.cs
+  - pkRadar.Data\XMLRepository.cs
+  - pkRadar.Views\HudFormat.cs
+  - pkRadar.Views\MainView.cs
+  - pkRadar.Views\MiniHudView.cs
+  - pkRadar\PluginCore.cs.backup (optional - can delete this file)
+
+
+STEP 8: Update PluginCore.cs String References
+-----------------------------------------------
+File: pkRadar\PluginCore.cs
+
+Change Line 26:
+  OLD: [FriendlyName("pkRadar")]
+  NEW: [FriendlyName("MegaRadar")]
+
+Find and replace in PluginCore.cs:
+  FIND: "pkRadar
+  REPLACE: "MegaRadar
+
+This will update all chat messages like:
+  - "pkRadar: Ignoring..."
+  - "pkRadar Refreshed"
+  - "pkRadar Rescanned"
+  - "pkRadar Reloaded"
+  - "pkRadar: Plugin Initialized"
+  - "pkRadar Added..."
+
+Change Line 3889 (embedded resource path):
+  OLD: "pkRadar.Images.RedIcon.png"
+  NEW: "MegaRadar.Images.RedIcon.png"
+
+
+SECTION D: UPDATE DOCUMENTATION
+--------------------------------
+
+STEP 9: Update ReadMe.txt (All References)
+-------------------------------------------
+File: ReadMe.txt
+
+Find and replace in ReadMe.txt:
+  FIND: pkRadar
+  REPLACE: MegaRadar
+
+This will update:
+  - Plugin name in title (line 2)
+  - Description (line 24)
+  - All command references (/pkRadar → /MegaRadar)
+  - File paths (C:\Games\pkRadar_debuffs.txt → C:\Games\MegaRadar_debuffs.txt)
+  - All other documentation references
+
+
+STEP 10: Update Resource File References (if needed)
+-----------------------------------------------------
+File: pkRadar.Properties.Resources.resx
+
+Open in text editor and check for any "pkRadar" references.
+Replace with "MegaRadar" if found.
+
+
+===============================================================================
+PART 3: BUILD AND VERIFY
+===============================================================================
+
+STEP 11: Clean Solution
+------------------------
+Run: dotnet clean
+Or: Delete bin\ and obj\ folders manually
+
+STEP 12: Build Solution
+------------------------
+Run: "C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\MSBuild.exe" "pkRadar(5).csproj" -p:Configuration=Release
+
+Expected output:
+  - bin\Release\net472\MegaRadar.dll (NEW NAME!)
+  - bin\Release\net472\MegaRadar.pdb
+
+STEP 13: Verify Build Output
+-----------------------------
+Check that the following exist:
+  ✓ bin\Release\net472\MegaRadar.dll
+  ✓ bin\Release\net472\Data\dungeons_new.txt
+  ✓ bin\Release\net472\Data\towns.txt
+  ✓ bin\Release\net472\Data\portals.txt
+  ✓ bin\Release\net472\Data\recall_locations.txt
+  ✓ bin\Release\net472\Data\locationsdb.txt
+
+STEP 14: Test Plugin
+---------------------
+1. Copy MegaRadar.dll to Decal plugins folder
+2. Launch AC and enable plugin
+3. Verify:
+   - Plugin loads without errors
+   - UI appears correctly
+   - Commands work (/MegaRadar help)
+   - Portal tracking works
+   - All sounds play
+   - Settings persist
+
+
+===============================================================================
+TROUBLESHOOTING
+===============================================================================
+
+ISSUE: Plugin won't load
+CAUSE: Embedded resource paths don't match
+FIX: Double-check all LogicalName entries in .csproj match physical filenames
+
+ISSUE: UI doesn't appear
+CAUSE: XML view files not found as embedded resources
+FIX: Verify MegaRadar.Views.MainView.xml and MegaRadar.Views.MiniHudView.xml
+     are embedded correctly in .csproj
+
+ISSUE: Icons missing
+CAUSE: Icon file names don't match embedded resource paths
+FIX: Verify icon filenames match exactly what's in .csproj
+
+ISSUE: User settings lost
+CAUSE: Plugin looks for different XML settings file
+FIX: User settings are stored in Documents folder - they may need to be
+     manually renamed or plugin updated to migrate old settings
+
+
+===============================================================================
+ROLLBACK PROCEDURE
+===============================================================================
+
+If something goes wrong:
+1. Restore from backup folder
+2. Copy contents back to "PkRadar Fresh"
+3. Rebuild
+
+Backup command (run BEFORE starting):
+cmd /c "robocopy \"C:\Users\xxtin\OneDrive\Documents\PkRadar Fresh\" \"C:\Users\xxtin\OneDrive\Documents\PkRadar_Fresh_PreRename_Backup\" /MIR /R:0 /W:0 /XD \".vs\" \"bin\" \"obj\""
+
+
+===============================================================================
+CHECKLIST
+===============================================================================
+
+Before starting:
+[ ] All current issues fixed and tested
+[ ] Backup created
+[ ] Visual Studio closed
+
+Version Update (2 files):
+[ ] AssemblyInfo.cs - Line 15 (AssemblyFileVersion)
+[ ] AssemblyInfo.cs - Line 16 (AssemblyVersion)
+[ ] ReadMe.txt - Line 435 (Version)
+
+Rename - Project Files (3 files):
+[ ] pkRadar(5).csproj - AssemblyName
+[ ] pkRadar(5).csproj - EmbeddedResource entries (4 changes)
+[ ] pkRadar(5).csproj - None Remove entries (4 changes)
+[ ] AssemblyInfo.cs - AssemblyTitle
+[ ] AssemblyInfo.cs - AssemblyProduct
+
+Rename - Physical Files (4 files):
+[ ] pkRadar.Views.MainView.xml → MegaRadar.Views.MainView.xml
+[ ] pkRadar.Views.MiniHudView.xml → MegaRadar.Views.MiniHudView.xml
+[ ] pkRadar2.Images.icon.png → MegaRadar.Images.icon.png
+[ ] pkRadar3.Images.icon.png → MegaRadar.Images.icon2.png
+
+Rename - Source Code (29 files):
+[ ] Find/replace "namespace pkRadar" → "namespace MegaRadar" in all .cs files
+[ ] PluginCore.cs - Line 26 FriendlyName
+[ ] PluginCore.cs - Find/replace "pkRadar → "MegaRadar
+[ ] PluginCore.cs - Line 3889 embedded resource path
+
+Rename - Documentation:
+[ ] ReadMe.txt - Find/replace pkRadar → MegaRadar
+
+Build & Test:
+[ ] Clean solution
+[ ] Build solution (no errors)
+[ ] Verify MegaRadar.dll created
+[ ] Verify Data folder copied
+[ ] Test in-game
+[ ] All features working
+
+
+===============================================================================
+ESTIMATED TIME: 20-30 minutes
+DIFFICULTY: Medium
+RISK LEVEL: Medium (test thoroughly after completion)
+===============================================================================

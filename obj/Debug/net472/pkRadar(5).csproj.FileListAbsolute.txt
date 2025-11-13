@@ -1,0 +1,17 @@
+C:\Users\xxtin\OneDrive\Documents\PkRadar Fresh\obj\Debug\net472\pkRadar(5).csproj.AssemblyReference.cache
+C:\Users\xxtin\OneDrive\Documents\PkRadar Fresh\obj\Debug\net472\pkRadar.Properties.Resources.resources
+C:\Users\xxtin\OneDrive\Documents\PkRadar Fresh\obj\Debug\net472\Properties.Resources.resources
+C:\Users\xxtin\OneDrive\Documents\PkRadar Fresh\obj\Debug\net472\pkRadar(5).csproj.GenerateResource.cache
+C:\Users\xxtin\OneDrive\Documents\PkRadar Fresh\bin\Debug\net472\Data\dungeons.txt
+C:\Users\xxtin\OneDrive\Documents\PkRadar Fresh\bin\Debug\net472\Data\locationsdb.txt
+C:\Users\xxtin\OneDrive\Documents\PkRadar Fresh\bin\Debug\net472\pkRadar.dll
+C:\Users\xxtin\OneDrive\Documents\PkRadar Fresh\bin\Debug\net472\pkRadar.pdb
+C:\Users\xxtin\OneDrive\Documents\PkRadar Fresh\bin\Debug\net472\Decal.Adapter.dll
+C:\Users\xxtin\OneDrive\Documents\PkRadar Fresh\bin\Debug\net472\Decal.Interop.Core.DLL
+C:\Users\xxtin\OneDrive\Documents\PkRadar Fresh\bin\Debug\net472\VirindiViewService.dll
+C:\Users\xxtin\OneDrive\Documents\PkRadar Fresh\bin\Debug\net472\Decal.Adapter.xml
+C:\Users\xxtin\OneDrive\Documents\PkRadar Fresh\obj\Debug\net472\pkRadar(5).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\xxtin\OneDrive\Documents\PkRadar Fresh\obj\Debug\net472\pkRadar(5).csproj.CoreCompileInputs.cache
+C:\Users\xxtin\OneDrive\Documents\PkRadar Fresh\obj\Debug\net472\pkRadar(5).csproj.CopyComplete
+C:\Users\xxtin\OneDrive\Documents\PkRadar Fresh\obj\Debug\net472\pkRadar.dll
+C:\Users\xxtin\OneDrive\Documents\PkRadar Fresh\obj\Debug\net472\pkRadar.pdb

@@ -1,0 +1,61 @@
+
+	protected void MeleeList_Click(object sender, int row, int col)
+	{
+		//IL_0003: Unknown result type (might be due to invalid IL or missing references)
+		//IL_0009: Expected O, but got Unknown
+		try
+		{
+			ResetAfkTimer();
+			HudList val = (HudList)sender;
+
+			// Get weapon ID from column 7 (hidden)
+			int weaponId = int.Parse(((HudStaticText)val[row][7]).Text);
+
+			// Column 2: BL (Blood Loather) button - Spell ID 4396
+			if (col == 2)
+			{
+				if (Core.Actions.IsValidObject(weaponId))
+				{
+					Host.Actions.CastSpell(4396, weaponId);
+				}
+				return;
+			}
+
+			// Column 3: LB (Lure Blade) button - Spell ID 4411
+			if (col == 3)
+			{
+				if (Core.Actions.IsValidObject(weaponId))
+				{
+					Host.Actions.CastSpell(4411, weaponId);
+				}
+				return;
+			}
+
+			// Column 6: Delete button
+			if (col == 6)
+			{
+				val.RemoveRow(row);
+				return;
+			}
+
+			// Any other column: Select the weapon
+			if (Core.Actions.IsValidObject(weaponId))
+			{
+				CoreManager.Current.Actions.SelectItem(weaponId);
+				if (PointArrow != null)
+				{
+					((DisposableByRefObject)PointArrow).Dispose();
+				}
+				if (UsePointer)
+				{
+					PointArrow = Core.D3DService.PointToObject(weaponId, Color.Red.ToArgb());
+					LastSelected = weaponId;
+				}
+			}
+		}
+		catch (Exception ex)
+		{
+			DB.RecordException(ex);
+			CoreManager.Current.Actions.AddChatText("MeleeList_Click Exception: " + ex.Message, 5);
+		}
+	}

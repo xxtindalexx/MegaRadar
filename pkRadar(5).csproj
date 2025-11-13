@@ -1,0 +1,65 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>MegaRadar</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net472</TargetFramework>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="MegaRadar.Views.MainView.xml" />
+    <None Remove="MegaRadar.Views.MiniHudView.xml" />
+    <None Remove="MegaRadar.Images.icon.png" />
+    <None Remove="MegaRadar.Images.icon2.png" />
+    <EmbeddedResource Include="MegaRadar.Views.MainView.xml" LogicalName="MegaRadar.Views.MainView.xml" />
+    <EmbeddedResource Include="MegaRadar.Views.MiniHudView.xml" LogicalName="MegaRadar.Views.MiniHudView.xml" />
+    <EmbeddedResource Include="MegaRadar.Images.icon.png" LogicalName="MegaRadar.Images.icon.png" />
+    <EmbeddedResource Include="MegaRadar.Images.icon2.png" LogicalName="MegaRadar.Images.icon2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="pkRadar\Data\dungeons.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>Data\dungeons.txt</Link>
+    </Content>
+    <Content Include="pkRadar\Data\locationsdb.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>Data\locationsdb.txt</Link>
+    </Content>
+    <Content Include="pkRadar\Data\dungeons_new.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>Data\dungeons_new.txt</Link>
+    </Content>
+    <Content Include="pkRadar\Data\towns.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>Data\towns.txt</Link>
+    </Content>
+    <Content Include="pkRadar\Data\portals.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>Data\portals.txt</Link>
+    </Content>
+    <Content Include="pkRadar\Data\recall_locations.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Link>Data\recall_locations.txt</Link>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Decal.Adapter">
+      <HintPath>..\..\..\..\..\Program Files (x86)\Decal 3.0\Decal.Adapter.dll</HintPath>
+    </Reference>
+    <Reference Include="Decal.Interop.Core">
+      <HintPath>..\..\..\..\..\Program Files (x86)\Decal 3.0\Decal.Interop.Core.DLL</HintPath>
+    </Reference>
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="VirindiViewService">
+      <HintPath>..\PkRadar decompiled\Third Party\Virindi\VirindiViewService.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

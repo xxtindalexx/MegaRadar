@@ -1,0 +1,19 @@
+﻿Aerlinthe Island ;84.1n, 47.2e
+Aphus Lassel ;2.3n, 95.5e
+Asheron's Island ;16.1n, 69.3e
+Asheron's Castle;21.3n, 69.2e
+Dark Isle ;84.7n, 58.6e
+GearKnight Tent;12.3s, 74.9w
+GraveYard;65.4s, 44.0w
+Neftet Tent;22.2s, 6.2e
+Moarsman Island ;91.2s, 52.2w
+Mount Lethe;33.8s, 85.3w
+Olthoi Island ;43.8n, 54.9e
+Singularity Caul ;98.0s, 94.7w
+Ulgrim's Island ;94.8s, 9.7w
+VR Base;43.3s, 41.5e
+VR Top;42.7s, 42.8e
+Sanctuary;82.5s, 93.4e
+Freebooter Isle;62.4s, 96.0e
+Vissidal Island ;80.2n, 59.4e
+Rynthid Encampment;61.6s, 63.2w

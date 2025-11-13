@@ -1,0 +1,207 @@
+===============================================================================
+                    MegaRadar Plugin Installation Issues
+                         Troubleshooting Guide
+===============================================================================
+
+If MegaRadar fails to register in Decal, try these solutions in order:
+
+===============================================================================
+SOLUTION 1: UNBLOCK ALL DLL FILES (MOST COMMON FIX)
+===============================================================================
+
+Windows blocks DLL files downloaded from the internet for security.
+You must unblock ALL DLLs, not just MegaRadar.dll!
+
+METHOD A - Use the Unblock Script (EASIEST):
+--------------------------------------------
+1. Right-click "UNBLOCK_ALL_DLLS.ps1"
+2. Choose "Run with PowerShell"
+3. Wait for it to finish
+4. Try registering the plugin again
+
+METHOD B - Manual Unblock:
+---------------------------
+For EACH of these files:
+  - MegaRadar.dll
+  - VirindiViewService.dll (if included)
+  - Any other .dll files
+
+Do this:
+1. Right-click the DLL file
+2. Choose "Properties"
+3. At the bottom, check "Unblock" checkbox
+4. Click "Apply" then "OK"
+
+
+===============================================================================
+SOLUTION 2: INSTALL .NET FRAMEWORK 4.7.2 OR HIGHER
+===============================================================================
+
+MegaRadar requires .NET Framework 4.7.2 or higher.
+
+Check your version:
+1. Open Command Prompt
+2. Type: reg query "HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\NET Framework Setup\NDP\v4\Full" /v Release
+3. If the number is less than 461808, you need to update
+
+Download .NET Framework 4.8:
+https://dotnet.microsoft.com/download/dotnet-framework/net48
+
+
+===============================================================================
+SOLUTION 3: DISABLE ANTIVIRUS TEMPORARILY
+===============================================================================
+
+Your antivirus might be blocking the DLL even after unblocking.
+
+Try this:
+1. Temporarily disable Windows Defender / Antivirus
+2. Unblock all DLLs again (use the script)
+3. Register the plugin in Decal
+4. Re-enable your antivirus
+5. Add the Decal plugins folder to your antivirus exclusions
+
+
+===============================================================================
+SOLUTION 4: RUN DECAL AS ADMINISTRATOR
+===============================================================================
+
+1. Close Asheron's Call completely
+2. Right-click Decal launcher
+3. Choose "Run as Administrator"
+4. Try registering MegaRadar again
+
+
+===============================================================================
+SOLUTION 5: CHECK INSTALLATION LOCATION
+===============================================================================
+
+MegaRadar.dll must be in the correct folder:
+
+Typical locations:
+  - C:\Program Files (x86)\Decal 3.0\Plugins\
+  - C:\Games\Decal Plugins\
+  - Your custom Decal plugins folder
+
+IMPORTANT: The DLL must be in a persistent location, NOT in:
+  - Downloads folder
+  - Temp folder
+  - Desktop
+  - Zip archive
+
+
+===============================================================================
+SOLUTION 6: VERIFY DECAL INSTALLATION
+===============================================================================
+
+Make sure Decal is properly installed:
+
+1. Check that these files exist:
+   - C:\Program Files (x86)\Decal 3.0\Decal.exe
+   - C:\Program Files (x86)\Decal 3.0\Decal.Adapter.dll
+   - C:\Program Files (x86)\Decal 3.0\Decal.Interop.Core.DLL
+
+2. If any are missing, reinstall Decal:
+   - Download from: http://www.decaldev.com/
+
+
+===============================================================================
+SOLUTION 7: CHECK FOR FILE CORRUPTION
+===============================================================================
+
+The DLL might be corrupted during download/transfer.
+
+1. Delete MegaRadar.dll
+2. Re-download from the original source
+3. Compare file size with the original
+4. Unblock the new file
+5. Try registering again
+
+
+===============================================================================
+SOLUTION 8: CLEAR DECAL CACHE
+===============================================================================
+
+1. Close Asheron's Call and Decal
+2. Navigate to: C:\Users\[YourName]\AppData\Local\Decal 3.0\
+3. Delete all files in this folder (backup first if needed)
+4. Restart Decal
+5. Register MegaRadar again
+
+
+===============================================================================
+SOLUTION 9: CHECK EVENT VIEWER FOR ERRORS
+===============================================================================
+
+Windows Event Viewer can show why the DLL failed to load:
+
+1. Press Windows Key + R
+2. Type: eventvwr.msc
+3. Press Enter
+4. Go to: Windows Logs > Application
+5. Look for recent errors mentioning "Decal" or "MegaRadar"
+6. Copy the error message and search for solutions
+
+
+===============================================================================
+SOLUTION 10: DEPENDENCIES CHECK
+===============================================================================
+
+Make sure all required DLLs are present:
+
+Required files in Decal folder:
+  - Decal.Adapter.dll
+  - Decal.Interop.Core.DLL
+  - VirindiViewService.dll (in Plugins folder)
+
+If VirindiViewService.dll is missing:
+1. Download from: http://www.virindi.net/plugins/
+2. Install Virindi Tank or Virindi Bundle (includes VVS)
+3. Or manually place VirindiViewService.dll in plugins folder
+
+
+===============================================================================
+SOLUTION 11: PERMISSIONS CHECK
+===============================================================================
+
+Make sure you have proper file permissions:
+
+1. Right-click MegaRadar.dll
+2. Properties > Security tab
+3. Make sure your user account has:
+   - Read & Execute
+   - Read
+4. If not, click "Edit" and grant these permissions
+
+
+===============================================================================
+STILL NOT WORKING?
+===============================================================================
+
+If none of these solutions work, gather this information:
+
+1. Windows version (Win 7, 10, 11?)
+2. Exact error message from Decal
+3. Screenshot of the error
+4. Event Viewer error logs (from Solution 9)
+5. Result of running UNBLOCK_ALL_DLLS.ps1
+
+Contact: Discord - xxTindalexx
+
+
+===============================================================================
+PREVENTION FOR FUTURE DOWNLOADS
+===============================================================================
+
+To avoid this issue with future plugins:
+
+1. Always unblock DLLs immediately after downloading
+2. Keep a dedicated plugins folder (not Downloads or Desktop)
+3. Add your plugins folder to antivirus exclusions
+4. Keep .NET Framework updated
+
+
+===============================================================================
+Version: 2.0.0.0
+Last Updated: November 12th 2025
+===============================================================================
